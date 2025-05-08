@@ -9,4 +9,6 @@
     <%= product.price %>
   </p>
 
+<%= button_to "Buy Now", checkout_path(product), method: :post, class: "btn btn-primary" %>
+
 </div>
